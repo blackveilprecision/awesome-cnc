@@ -18,6 +18,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [CAM](#cam)
 - [Simulation & G-code Viewers](#simulation--g-code-viewers)
 - [Feeds & Speeds](#feeds--speeds)
+- [Pricing & Quoting](#pricing--quoting)
 - [CNC Project Files](#cnc-project-files)
 - [3D & CAD Model Libraries](#3d--cad-model-libraries)
 - [Learning Resources](#learning-resources)
@@ -134,6 +135,10 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [FSWizard](https://zero-divide.net/fswizard) - Free online and mobile feeds and speeds calculator from Zero-Divide, the developer of HSMAdvisor.
 - [G-Wizard](https://www.cnccookbook.com/g-wizard-feeds-speeds-calculator-mill/) - Commercial feeds and speeds calculator from CNCCookbook for mills, routers and lathes, with a hobby Lite edition.
 - [HSMAdvisor](https://hsmadvisor.com/) - Commercial Windows feeds and speeds calculator with a tool database and cutting force estimates.
+
+## Pricing & Quoting
+
+- [CraftQuote](https://craftquote-14u.pages.dev/) - Commercial quoting app for laser, CNC and 3D-print shops that prices a job from material, machine time and margin; three saved quotes a month free.
 
 ## CNC Project Files
 
