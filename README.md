@@ -126,6 +126,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 ## Simulation & G-code Viewers
 
 - [CAMotics](https://camotics.org/) - Open-source three-axis G-code simulator that renders toolpaths and the resulting cut workpiece in 3D.
+- [CNCGuard](https://zelrah.dev/projects/cncguard) - Source-available offline toolpath viewer and static analyzer for supported ISO/Fanuc-style three-axis milling G-code. ([Source code](https://github.com/usensoz/CNCGuard))
 - [NC Viewer](https://ncviewer.com/) - Free browser-based G-code viewer and machine simulator that processes files locally.
 
 ## Feeds & Speeds
