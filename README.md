@@ -91,6 +91,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [CadQuery](https://github.com/CadQuery/cadquery) - Open-source Python library for building parametric CAD models on the OpenCascade kernel.
 - [CarveRelief](https://carverelief.com/cnc-relief-carving-files) - Freemium browser tool for turning photos and logos into flat-backed relief STLs for CNC carving, with Google sign-in and credit-based AI generation.
 - [CutReady](https://cutready.site/png-to-dxf) - Traces raster artwork to true circular arcs in AutoCAD R12 DXF at physical scale in the browser.
+- [Excav8 Decorative Panel Layout](https://excav8-shop-tools.coralplume9.chatgpt.site/panels/) - Free closed-source browser tool for comparing perforated panel layouts and exporting SVG or DXF geometry.
 - [FreeCAD](https://www.freecad.org/) - Open-source parametric 3D modeler with sketcher, part design, assembly and an integrated CAM workbench.
 - [Inkscape](https://inkscape.org/) - Open-source SVG vector editor often used to prepare 2D artwork for routers, lasers and plasma.
 - [LibreCAD](https://librecad.org/) - Open-source, cross-platform 2D CAD application that reads and writes DXF and DWG files.
