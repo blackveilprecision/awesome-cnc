@@ -140,6 +140,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 
 ## Pricing & Quoting
 
+- [CNC Bar Stock Calculator](https://lz020316.github.io/order-check/bar-stock.html) - Free browser tool for comparing bar stock purchases, blank yields, leftovers, kerf, and end loss. ([Source code](https://github.com/Lz020316/order-check))
 - [CraftQuote](https://craftquote-14u.pages.dev/) - Commercial quoting app for laser, CNC and 3D-print shops that prices a job from material, machine time and margin; three saved quotes a month free.
 
 ## CNC Project Files
