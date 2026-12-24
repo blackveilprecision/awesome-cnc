@@ -182,6 +182,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [Pressfit](https://github.com/Veer-Sanghvi/pressfit) - Open-source Python CLI for calculating ISO 286 fit limits and clearance or interference bands.
 - [QuotedPart CNC Machining Cost Index](https://quotedpart.com/cnc-machining-cost-index) - Monthly CNC cost estimates for 26 milled, turned and sheet-metal parts across multiple quantities, with a free CC BY 4.0 CSV. ([Source code](https://github.com/Helios-One-Oy/cnc-machining-cost-index))
 - [RepRap G-code Wiki](https://reprap.org/wiki/G-code) - G-code and M-code reference across RepRap-family firmwares such as Marlin and RepRapFirmware.
+- [SpindleBrief](https://spindlebrief.com) - Directory of CNC and machinist software with pricing and platform details, plus a free milling feeds and speeds calculator.
 - [Titans of CNC Academy](https://academy.titansofcnc.com/) - Free CAD, CAM and CNC machining courses built around projects, with downloadable prints, models and setup sheets for each part.
 
 ## YouTube Channels
