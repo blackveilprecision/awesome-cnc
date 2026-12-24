@@ -76,6 +76,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [Carbide Motion](https://carbide3d.com/carbidemotion/) - Free machine control software for Carbide 3D's Shapeoko and Nomad machines.
 - [Carvera Community Controller](https://github.com/Carvera-Community/Carvera_Controller) - Community-developed, open-source controller software for Makera Carvera machines.
 - [CNC3D Commander](https://www.cnc3d.com.au/commander) - Free Windows G-code sender for GRBL-based machines, with probing, height mapping, overrides and bundled CAD/CAM.
+- [CNCDeck](https://github.com/timbot/cncdeck) - Open-source controller with a web UI, CLI, MCP server and simulator for desktop mills, currently supporting the Makera Carvera Air.
 - [CNCjs](https://cnc.js.org/) - Open-source web interface for Grbl, Marlin, Smoothieware and TinyG controllers, often run on a Raspberry Pi.
 - [gSender](https://sienci.com/gsender/) - Sienci Labs' open-source sender for grbl and grblHAL machines with 3D preview and probing tools.
 - [ioSender](https://github.com/terjeio/ioSender) - Open-source Windows G-code sender for Grbl and grblHAL that exposes grblHAL's extended features.
