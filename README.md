@@ -90,6 +90,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [build123d](https://github.com/gumyr/build123d) - Open-source Python BREP CAD framework on OpenCascade that evolves CadQuery's ideas with context managers.
 - [CADProps](https://www.cadprops.com/tools/step-viewer/) - Commercial browser-based STEP viewer for checking dimensions and sections before CNC quoting; viewing requires no account.
 - [CadQuery](https://github.com/CadQuery/cadquery) - Open-source Python library for building parametric CAD models on the OpenCascade kernel.
+- [CadToPage](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings that names the entities it cannot draw and exports a fitted A4 PDF; DWG support is partial.
 - [CarveRelief](https://carverelief.com/cnc-relief-carving-files) - Freemium browser tool for turning photos and logos into flat-backed relief STLs for CNC carving, with Google sign-in and credit-based AI generation.
 - [CutReady](https://cutready.site/png-to-dxf) - Traces raster artwork to true circular arcs in AutoCAD R12 DXF at physical scale in the browser.
 - [FreeCAD](https://www.freecad.org/) - Open-source parametric 3D modeler with sketcher, part design, assembly and an integrated CAM workbench.
