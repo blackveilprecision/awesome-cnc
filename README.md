@@ -108,6 +108,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 ## CAM
 
 - [Carbide Create](https://carbide3d.com/carbidecreate/) - Free design and 2.5D CAM software for routers with V-carving; the paid Pro version adds 3D tools.
+- [depth-map-preflight-mcp](https://github.com/mazycc/depth-map-preflight-mcp) - Open-source CLI and MCP server inspecting 16-bit laser depth map PNGs and watertight STL reliefs, with MOPA, xTool, CO2 and CNC baselines.
 - [dxf2gcode](https://sourceforge.net/projects/dxf2gcode/) - Open-source Python tool that converts 2D DXF, PDF and PS drawings into G-code with configurable postprocessors.
 - [Easel](https://easel.com/) - Browser-based CAD/CAM and machine control from Inventables; the Pro tier is a paid upgrade.
 - [Estlcam](https://www.estlcam.de/) - Commercial Windows CAM and machine control program for 2.5D, V-carving and STL machining with a one-time license.
