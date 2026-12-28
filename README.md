@@ -98,6 +98,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [Onshape](https://www.onshape.com/) - Commercial browser-based parametric CAD; the free plan is for non-commercial work in public documents.
 - [OpenSCAD](https://openscad.org/) - Open-source, script-based solid modeler that builds 3D models from code using CSG operations.
 - [openSolid](https://github.com/winterlzd/openSolid) - Parametric CAD prototype for sketching mechanical parts and exporting STEP solids or DXF profiles for CAM.
+- [PhotoToLaser](https://www.phototolaser.com) - Freemium browser tool for dithering photos and creating 16-bit relief depth maps for laser engraving. ([Source code](https://github.com/Aimark-dai/laser-engraving-dpi-guide))
 - [Pic2SVG](https://pic2svg.com/) - Freemium web tool that traces raster images into editable SVG paths and exports DXF for CNC artwork preparation.
 - [QCAD](https://qcad.org/) - Open-source, cross-platform 2D CAD; paid Professional and QCAD/CAM editions add DWG support and G-code.
 - [SolidCraft CAD](https://solidcraftcad.com/) - Browser-based parametric CAD tool for sketching and 3D modeling with no install required; free to use.
