@@ -183,6 +183,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 
 - [Carbide 3D Getting Started with CNC](https://carbide3d.com/hub/courses/getting-started-cnc/) - Free introductory course on CNC terminology, tooling, software and workflow.
 - [CNCCookbook Free CNC Training](https://www.cnccookbook.com/online-cnc-training-courses-guides-help/) - Self-paced guides on G-code, feeds and speeds, CAD/CAM and CNC fundamentals.
+- [CNC Pilot Pro](https://github.com/CNCDaniel93/cnc-pilot-pro-community) - Offline Android companion offering lathe calculations, toolpath previews, threads, holes, and CNC turning lessons.
 - [Haas Learning Resources](https://www.haascnc.com/myhaas/Haas_Learning_Resources.html) - Hub for Haas Tip of the Day videos and training on CNC setup and programming.
 - [LinuxCNC G-code Reference](https://linuxcnc.org/docs/html/gcode/g-code.html) - Detailed reference for RS274/NGC G-codes as implemented in LinuxCNC.
 - [Machinery's Handbook](https://books.industrialpress.com/machinery-handbook/) - Standard reference for mechanical engineering and machining, now in its 32nd edition.
