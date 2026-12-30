@@ -188,6 +188,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [Haas Learning Resources](https://www.haascnc.com/myhaas/Haas_Learning_Resources.html) - Hub for Haas Tip of the Day videos and training on CNC setup and programming.
 - [LinuxCNC G-code Reference](https://linuxcnc.org/docs/html/gcode/g-code.html) - Detailed reference for RS274/NGC G-codes as implemented in LinuxCNC.
 - [Machinery's Handbook](https://books.industrialpress.com/machinery-handbook/) - Standard reference for mechanical engineering and machining, now in its 32nd edition.
+- [MechWiki](https://mechwiki.com/en/calc) - Free bilingual engineering calculators for pneumatic sizing, tap drills, gears, mechanisms, and mechanical standard parts.
 - [Pressfit](https://github.com/Veer-Sanghvi/pressfit) - Open-source Python CLI for calculating ISO 286 fit limits and clearance or interference bands.
 - [QuotedPart CNC Machining Cost Index](https://quotedpart.com/cnc-machining-cost-index) - Monthly CNC cost estimates for 26 milled, turned and sheet-metal parts across multiple quantities, with a free CC BY 4.0 CSV. ([Source code](https://github.com/Helios-One-Oy/cnc-machining-cost-index))
 - [RepRap G-code Wiki](https://reprap.org/wiki/G-code) - G-code and M-code reference across RepRap-family firmwares such as Marlin and RepRapFirmware.
