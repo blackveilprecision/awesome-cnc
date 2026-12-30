@@ -119,6 +119,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [FreeCAD CAM Workbench](https://wiki.freecad.org/CAM_Workbench) - FreeCAD's built-in toolpath generator, named the Path workbench before FreeCAD 1.0.
 - [Fusion CAM](https://www.autodesk.com/products/fusion-360/fusion-for-manufacturing) - CAM inside Autodesk Fusion covering 2.5D to 5-axis milling, turning and editable post-processors.
 - [G-Code Ripper](https://www.scorchworks.com/Gcoderipper/gcoderipper.html) - Open-source G-code tool for scaling, rotary wrapping, auto-probing and splitting programs.
+- [HybridCAM](https://github.com/BrutaliAtklats/hybridcam) - Offline 2.5D and 3D CAD/CAM desktop app for woodworking with nesting, V-carve inlays, simulation and GRBL control; free for personal use.
 - [Kiri:Moto](https://grid.space/kiri/) - Open-source browser-based slicer and CAM that generates 2.5D milling, laser and 3D printing toolpaths locally.
 - [LightBurn](https://lightburnsoftware.com/) - Commercial layout, editing and machine control software for laser cutters and engravers.
 - [Makera CAM](https://www.makera.com/pages/software) - CAM for Makera Carvera machines, free for owners; its successor Makera Studio is in public beta.
