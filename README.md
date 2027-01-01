@@ -145,6 +145,7 @@ Routers, mills, lathes, plasma tables and lasers: the machines, the software tha
 - [FSWizard](https://zero-divide.net/fswizard) - Free online and mobile feeds and speeds calculator from Zero-Divide, the developer of HSMAdvisor.
 - [G-Wizard](https://www.cnccookbook.com/g-wizard-feeds-speeds-calculator-mill/) - Commercial feeds and speeds calculator from CNCCookbook for mills, routers and lathes, with a hobby Lite edition.
 - [HSMAdvisor](https://hsmadvisor.com/) - Commercial Windows feeds and speeds calculator with a tool database and cutting force estimates.
+- [MetalShopMath](https://metalshopmath.com/) - Free browser-based calculators for tap drill sizes, speeds and feeds, and bolt circles.
 
 ## Pricing & Quoting
 
